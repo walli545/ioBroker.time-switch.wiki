@@ -1,5 +1,3 @@
-# How to set up an on/off schedule
-
   1. Install the adapter and create an instance (one instance can handle many schedules) 
   2. Go to the instance settings and click `Add on/off schedule` to create a new schedule (one schedule can switch one to ten ioBroker states).
      
