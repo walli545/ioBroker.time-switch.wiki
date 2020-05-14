@@ -1,0 +1,29 @@
+It is possible to customize the styling of the widget by defining css custom properties. Just add the following code snippet to your global or project css definitions in vis. Adjust the colors and fonts to your liking. The comments can be removed if they are not needed. All properties can be omitted as they come with reasonable default values, just include the ones you want to change.
+
+```
+app-on-off-schedule-widget {
+    /* Primary color (button background, toggle switch color) */
+    --ts-widget-primary-color: #337ab7;
+
+    /* Background color of the widget */
+    --ts-widget-bg-color: #424242;
+    /* Background color of the triggers */
+    --ts-widget-trigger-bg-color: #272727;
+
+    /* Foreground color (font color and scrollbar color) */
+    --ts-widget-fg-color: white;
+    /* Font color of the switched states id */
+    --ts-widget-oid-fg-color: #a5a5a5;
+    /* Font color in buttons */
+    --ts-widget-btn-fg-color: #ffffff;
+    /* Font color of a disabled weekday (enabled is in foreground color) */
+    --ts-widget-weekdays-disabled-fg-color: #5D5D5D;
+
+    /* Font family used in the whole widget */
+    --ts-widget-font-family: 'Roboto', 'Segoe UI', BlinkMacSystemFont, system-ui, -apple-system;
+
+    /* Applies a filter to icons used in buttons (safe, edit, remove, cancel), for
+       white use invert(1) and for black invert(0) */
+    --ts-widget-img-btn-filter: invert(1);
+}
+```
