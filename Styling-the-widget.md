@@ -1,4 +1,6 @@
-It is possible to customize the styling of the widget by defining css custom properties. Just add the following code snippet to your global or project css definitions in vis. Adjust the colors and fonts to your liking. The comments can be removed if they are not needed. All properties can be omitted as they come with reasonable default values, just include the ones you want to change. When inserted into vis errors are shown, you can just ignore them, it should work nevertheless. 
+It is possible to customize the styling of the widget by defining css custom properties. Just add the following code snippet to your global or project css definitions in vis. Adjust the colors and fonts to your liking. The comments can be removed if they are not needed. All properties can be omitted as they come with reasonable default values, just include the ones you want to change.
+
+_When inserted into vis errors are shown, you can just ignore them, it should work nevertheless. _
 
 ```
 app-on-off-schedule-widget {
