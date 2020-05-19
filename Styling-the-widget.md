@@ -24,14 +24,29 @@ app-on-off-schedule-widget {
     --ts-widget-weekdays-enabled-fg-color: white;
     /* Font color of the name of the widget (defaults to --ts-widget-fg-color) */
     --ts-widget-name-fg-color: white;
+    /* Font color of switched time (defaults to --ts-widget-fg-color) */
+    --ts-widget-switched-time-fg-color: white;
+    /* Font color of switched value (defaults to --ts-widget-fg-color)*/
+    --ts-widget-switched-value-fg-color: white;
 
     /* Font family used in the whole widget */
     --ts-widget-font-family: 'Roboto', 'Segoe UI', BlinkMacSystemFont, system-ui, -apple-system;
     /* Font size of the name of the widget */
     --ts-widget-name-font-size: 2em;
+    /* Font size of the switched oid */
+    --ts-widget-oid-font-size: 30px;
 
     /* Applies a filter to icons used in buttons (safe, edit, remove, cancel), for
        white use invert(1) and for black invert(0) */
     --ts-widget-img-btn-filter: invert(1);
+
+    /* ! Changing these may break the layout, change at your own risk */
+
+    /* Font size of weekdays */
+    --ts-widget-weekdays-font-size: 23px;
+    /* Font size of switched value (on/off) */
+    --ts-widget-switched-value-font-size: 2em;
+    /* Font size of switched time */
+    --ts-widget-switched-time-font-size: 2em;
 }
 ```
