@@ -28,6 +28,10 @@ app-on-off-schedule-widget {
     --ts-widget-switched-time-fg-color: white;
     /* Font color of switched value (defaults to --ts-widget-fg-color)*/
     --ts-widget-switched-value-fg-color: white;
+    /* Font color of the astro time (defaults to --ts-widget-fg-color) */
+    --ts-widget-astro-time-fg-color: black;
+    /* Font color of the astro time's shift */
+    --ts-widget-astro-shift-fg-color: #5d5d5d;
 
     /* Font family used in the whole widget */
     --ts-widget-font-family: 'Roboto', 'Segoe UI', BlinkMacSystemFont, system-ui, -apple-system;
@@ -39,6 +43,13 @@ app-on-off-schedule-widget {
     /* Applies a filter to icons used in buttons (safe, edit, remove, cancel), for
        white use invert(1) and for black invert(0) */
     --ts-widget-img-btn-filter: invert(1);
+    
+    /* Add trigger dropdown background color */
+    --ts-widget-add-trigger-dropdown-bg-color: #f1f1f1;
+    /* Add trigger dropdown font color */
+    --ts-widget-add-trigger-dropdown-fg-color: black;
+    /* Add trigger dropdown hover background color */
+    --ts-widget-add-trigger-dropdown-hover-bg-color: #ddd;
 
     /* ! Changing these may break the layout, change at your own risk */
 
@@ -48,5 +59,9 @@ app-on-off-schedule-widget {
     --ts-widget-switched-value-font-size: 2em;
     /* Font size of switched time */
     --ts-widget-switched-time-font-size: 2em;
+    /* Font size of the astro time (e.g. Sunrise, ...) */
+    --ts-widget-astro-time-font-size: 1.5em;
+    /* Font size of the astro time's shift */
+    --ts-widget-astro-shift-font-size: 1em;
 }
 ```
