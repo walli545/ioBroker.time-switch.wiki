@@ -32,6 +32,8 @@ app-on-off-schedule-widget {
     --ts-widget-astro-time-fg-color: black;
     /* Font color of the astro time's shift */
     --ts-widget-astro-shift-fg-color: #5d5d5d;
+    /* Font color of condition (defaults to --ts-widget-fg-color) */
+    --ts-widget-condition-fg-color: white;
 
     /* Font family used in the whole widget */
     --ts-widget-font-family: 'Roboto', 'Segoe UI', BlinkMacSystemFont, system-ui, -apple-system;
@@ -39,6 +41,11 @@ app-on-off-schedule-widget {
     --ts-widget-name-font-size: 2em;
     /* Font size of the switched oid */
     --ts-widget-oid-font-size: 30px;
+
+    /* Display of edit name button. Use 'none' to hide the button and 'block' to show it
+    --ts-widget-edit-name-button-display: block;
+    /* Display of condition. Use 'none' to hide the condition and 'block' to show it
+    -ts-widget-condition-display: block;
 
     /* Applies a filter to icons used in buttons (safe, edit, remove, cancel), for
        white use invert(1) and for black invert(0) */
@@ -63,5 +70,7 @@ app-on-off-schedule-widget {
     --ts-widget-astro-time-font-size: 1.5em;
     /* Font size of the astro time's shift */
     --ts-widget-astro-shift-font-size: 1em;
+    /* Font size of condition */
+    --ts-widget-condition-font-size: 1em;
 }
 ```
