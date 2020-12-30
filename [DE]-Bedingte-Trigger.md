@@ -1,5 +1,3 @@
-# Bedingte Trigger
-
 Mithilfe von bedingten Triggern kann für alle Arten von Triggern (Zeit, Astro) eine zusätzliche Abfrage eingebaut werden, die beim Auslösen des Triggers durchgeführt wird. Ist diese Abfrage (Bedingung) war, löst der Trigger mit dem eingestellten Wert aus. Trifft die Bedingung nicht zu, geschieht nichts.
 
 Um bedingte Trigger anzulegen, muss folgendermaßen vorgegangen werden:
