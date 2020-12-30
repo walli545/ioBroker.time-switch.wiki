@@ -1,7 +1,7 @@
 <ul>
   <li>English documentation
     <ul>
-      <li>[Initial Setup](/walli545/ioBroker.time-switch/wiki/Using-the-adapter-(English))</li>
+      <li><a href="Using-the-adapter-(English))">Initial Setup<a/></li>
       <li>Sub-page two</li>
     </ul>
   </li>
