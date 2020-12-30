@@ -7,8 +7,8 @@
   </li>
   <li>German documentation
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="%5BDE%5D-Benutzen-des-Adapters">Benutzen des Adapters<a/></li>
+      <li><a href="%5BDE%5D-Bedingte-Trigger">Bedingte Trigger<a/></li>
     </ul>
   </li>
 </ul>
