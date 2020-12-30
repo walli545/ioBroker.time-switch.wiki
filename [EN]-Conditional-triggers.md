@@ -1,0 +1,1 @@
+This documentation entry is not yet translated. See the German version: [Bedingte Trigger](%5BDE%5D-Bedingte-Trigger)
