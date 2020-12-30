@@ -1,4 +1,5 @@
 <ul>
+  <li><a href="/">Home<a/></li>
   <li>English documentation
     <ul>
       <li><a href="%5BEN%5D-Using-the-adapter">Using the adapter<a/></li>
