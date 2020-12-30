@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="/">Home<a/></li>
+  <li><a href="/walli545/ioBroker.time-switch/wiki">Home<a/></li>
   <li>English documentation
     <ul>
       <li><a href="%5BEN%5D-Using-the-adapter">Using the adapter<a/></li>
