@@ -1,1 +1,1 @@
-Diese Anleitung wurde noch nicht übersetzt. Bitte benutzen Sie die Englische Version: [Styling the widget](%5BEN%5D-Styling-the-widget)
+Diese Anleitung wurde noch nicht übersetzt. Bitte benutzen Sie die englische Version: [Styling the widget](%5BEN%5D-Styling-the-widget)
